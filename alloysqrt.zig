@@ -5,4 +5,4 @@ pub inline fn alloysqrt(x: f32) f32 {
     const aux: f32 = @bitCast(3736024371 - ntr);
     const res = pos * pos - x;
     return aux * res + pos;
-} //heads up: denormals will return garbage outputs, negative inputs might crash (integer overflow), and special cases will also probably crash idk
+} //0 and denormals return garbage with this method
